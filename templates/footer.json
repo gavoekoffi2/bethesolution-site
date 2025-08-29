@@ -1,0 +1,95 @@
+{
+  "version": "0.4",
+  "title": "Footer Template",
+  "type": "footer",
+  "content": [
+    {
+      "id": "section_footer_main",
+      "elType": "section",
+      "settings": {
+        "background_background": "gradient",
+        "background_color": "#166534",
+        "background_color_b": "#14532d",
+        "background_gradient_type": "linear",
+        "background_gradient_angle": { "unit": "deg", "size": 135 },
+        "padding": { "unit": "px", "top": "128", "right": "0", "bottom": "64", "left": "0" },
+        "color_all_colors": "#ffffff"
+      },
+      "elements": [
+        {
+          "id": "column_footer_main",
+          "elType": "column",
+          "elements": [
+            {
+              "id": "inner_section_footer_cols",
+              "elType": "section",
+              "elements": [
+                {
+                  "id": "footer_col_1",
+                  "elType": "column",
+                  "settings": { "_inline_size": 25 },
+                  "elements": [
+                    { "id": "logo_footer", "elType": "widget", "widgetType": "image", "settings": { "image": { "url": "uploads/2024/08/logo-white.svg" }, "align": "left" } },
+                    { "id": "desc_footer", "elType": "widget", "widgetType": "text-editor", "settings": { "editor": "<p class='text-gray-300'>Nous transformons le potentiel des jeunes diplômés en sciences humaines en succès professionnels remarquables à travers l'Afrique.</p>" } },
+                    { "id": "socials_footer", "elType": "widget", "widgetType": "social-icons", "settings": { "shape": "circle", "social_icon_list": [ { "social": "facebook" }, { "social": "twitter" }, { "social": "linkedin" }, { "social": "instagram" } ] } }
+                  ]
+                },
+                {
+                  "id": "footer_col_2",
+                  "elType": "column",
+                  "settings": { "_inline_size": 25 },
+                  "elements": [
+                    { "id": "heading_nav", "elType": "widget", "widgetType": "heading", "settings": { "title": "Navigation Rapide", "header_size": "h3", "title_color": "#fcd34d" } },
+                    { "id": "menu_nav", "elType": "widget", "widgetType": "nav-menu", "settings": { "layout": "vertical", "color_menu_item": "#d1d5db", "color_menu_item_hover": "#fcd34d" } }
+                  ]
+                },
+                {
+                  "id": "footer_col_3",
+                  "elType": "column",
+                  "settings": { "_inline_size": 25 },
+                   "elements": [
+                    { "id": "heading_programs", "elType": "widget", "widgetType": "heading", "settings": { "title": "Nos Programmes", "header_size": "h3", "title_color": "#fcd34d" } },
+                    { "id": "menu_programs", "elType": "widget", "widgetType": "nav-menu", "settings": { "layout": "vertical", "color_menu_item": "#d1d5db", "color_menu_item_hover": "#fcd34d" } }
+                  ]
+                },
+                {
+                  "id": "footer_col_4",
+                  "elType": "column",
+                  "settings": { "_inline_size": 25 },
+                  "elements": [
+                    { "id": "heading_contact", "elType": "widget", "widgetType": "heading", "settings": { "title": "Contact", "header_size": "h3", "title_color": "#fcd34d" } },
+                    { "id": "contact_info", "elType": "widget", "widgetType": "icon-list" },
+                    { "id": "contact_button", "elType": "widget", "widgetType": "button", "settings": { "text": "Contactez-nous", "link": { "url": "/contact" }, "align": "stretch" } }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "inner_section_copyright",
+              "elType": "section",
+              "settings": { "margin": { "top": "64" }, "padding": { "top": "32" }, "border_border_type": "solid", "border_width": { "top": "1" }, "border_color": "rgba(255,255,255,0.2)" },
+              "elements": [
+                {
+                  "id": "copyright_col_1",
+                  "elType": "column",
+                  "settings": { "_inline_size": 50, "justify_content": "flex-start" },
+                  "elements": [
+                    { "id": "copyright_text", "elType": "widget", "widgetType": "text-editor", "settings": { "editor": "<p class='text-gray-400'>© 2024 Be The Solution Academy. Tous droits réservés.</p>" } }
+                  ]
+                },
+                {
+                  "id": "copyright_col_2",
+                  "elType": "column",
+                  "settings": { "_inline_size": 50, "justify_content": "flex-end" },
+                  "elements": [
+                    { "id": "legal_menu", "elType": "widget", "widgetType": "nav-menu", "settings": { "layout": "horizontal", "pointer": "none", "color_menu_item": "#9ca3af", "color_menu_item_hover": "#fcd34d" } }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

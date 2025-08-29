@@ -1,0 +1,63 @@
+{
+  "version": "0.4",
+  "title": "Réseau Archive",
+  "type": "archive",
+  "content": [
+    {
+      "id": "section_reseau_hero",
+      "elType": "section",
+      "settings": {
+        "background_image": { "url": "images/reseau-hero-networking-v2.jpg" }
+      },
+      "elements": [
+        {
+          "id": "column_reseau_hero",
+          "elType": "column",
+          "elements": [
+            { "id": "reseau_heading", "elType": "widget", "widgetType": "heading", "settings": { "title": "Réseau Professionnel d'Excellence" } }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section_reseau_filters",
+      "elType": "section",
+      "elements": [
+        {
+          "id": "column_reseau_filters",
+          "elType": "column",
+          "elements": [
+            { "id": "filter_buttons_reseau", "elType": "widget", "widgetType": "posts", "settings": { "show_filter_bar": "yes", "taxonomy_filter": "expertise" } }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section_reseau_grid",
+      "elType": "section",
+      "elements": [
+        {
+          "id": "column_reseau_grid",
+          "elType": "column",
+          "elements": [
+            {
+              "id": "posts_grid_reseau",
+              "elType": "widget",
+              "widgetType": "posts",
+              "settings": {
+                "post_type": "mentor",
+                "posts_per_page": 6,
+                "skin": "cards"
+              },
+              "custom_fields_to_display": [
+                "job_title",
+                "company",
+                "status"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

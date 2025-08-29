@@ -1,0 +1,82 @@
+{
+  "version": "0.4",
+  "title": "Header Template",
+  "type": "header",
+  "content": [
+    {
+      "id": "section_header",
+      "elType": "section",
+      "settings": {
+        "layout": "full_width",
+        "height": "min-height",
+        "min_height": { "unit": "px", "size": 64 },
+        "background_background": "classic",
+        "background_color": "rgba(255,255,255,0.95)",
+        "sticky": "top",
+        "sticky_effects_offset": 100,
+        "box_shadow_box_shadow_type": "yes",
+        "box_shadow_box_shadow": { "horizontal": 0, "vertical": 4, "blur": 6, "spread": -1, "color": "rgba(0,0,0,0.1)" },
+        "border_border_type": "solid",
+        "border_width": { "bottom": "1", "unit": "px", "isLinked": false },
+        "border_color": "#f3f4f6",
+        "custom_css": "backdrop-filter: saturate(180%) blur(20px);"
+      },
+      "elements": [
+        {
+          "id": "column_header",
+          "elType": "column",
+          "elements": [
+            {
+              "id": "inner_section_header",
+              "elType": "section",
+              "elements": [
+                {
+                  "id": "column_logo",
+                  "elType": "column",
+                  "settings": { "_inline_size": 25, "justify_content": "flex-start" },
+                  "elements": [
+                    { "id": "logo_widget", "elType": "widget", "widgetType": "image", "settings": { "image": { "url": "uploads/2024/08/logo.svg" } } }
+                  ]
+                },
+                {
+                  "id": "column_nav",
+                  "elType": "column",
+                  "settings": { "_inline_size": 50, "justify_content": "center", "hide_on_mobile": true, "hide_on_tablet": true },
+                  "elements": [
+                    {
+                      "id": "nav_menu",
+                      "elType": "widget",
+                      "widgetType": "nav-menu",
+                      "settings": {
+                        "layout": "horizontal", "pointer": "underline", "animation_line": "grow",
+                        "typography_typography": "custom", "typography_font_family": "Poppins", "typography_font_weight": "500",
+                        "color_menu_item": "#374151", "color_menu_item_hover": "#16a34a"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "column_buttons",
+                  "elType": "column",
+                  "settings": { "_inline_size": 25, "justify_content": "flex-end", "hide_on_mobile": true, "hide_on_tablet": true },
+                  "elements": [
+                     { "id": "button_login", "elType": "widget", "widgetType": "button", "settings": { "text": "Se connecter", "link": { "url": "/connexion" }, "button_type": "default", "typography_typography": "custom", "typography_font_weight": "600", "button_text_color": "#16a34a", "background_color": "rgba(0,0,0,0)", "border_border": "solid", "border_width": 2, "border_color": "#16a34a", "border_radius": 8 } },
+                     { "id": "button_signup", "elType": "widget", "widgetType": "button", "settings": { "text": "S'inscrire", "link": { "url": "/inscription" }, "button_type": "primary", "typography_typography": "custom", "typography_font_weight": "600", "button_text_color": "#ffffff", "background_color": "#16a34a", "border_radius": 8 } }
+                  ]
+                },
+                {
+                  "id": "column_hamburger",
+                  "elType": "column",
+                  "settings": { "justify_content": "flex-end", "hide_on_desktop": true },
+                  "elements": [
+                    { "id": "hamburger_menu", "elType": "widget", "widgetType": "icon", "settings": { "icon": { "value": "fas fa-bars", "library": "fa-solid" } } }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

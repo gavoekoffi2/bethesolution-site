@@ -1,0 +1,74 @@
+{
+  "version": "0.4",
+  "title": "Contact Page",
+  "type": "page",
+  "content": [
+    {
+      "id": "section_contact_hero",
+      "elType": "section",
+      "elements": [
+        {
+          "id": "column_contact_hero",
+          "elType": "column",
+          "elements": [
+            { "id": "contact_heading", "elType": "widget", "widgetType": "heading", "settings": { "title": "Contactez-nous" } }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section_contact_main",
+      "elType": "section",
+      "elements": [
+        {
+          "id": "inner_section_contact_main",
+          "elType": "section",
+          "elements": [
+            {
+              "id": "column_contact_form",
+              "elType": "column",
+              "settings": { "_inline_size": 60 },
+              "elements": [
+                { "id": "contact_form", "elType": "widget", "widgetType": "form", "settings": { "form_name": "Contact Form" } }
+              ]
+            },
+            {
+              "id": "column_contact_info",
+              "elType": "column",
+              "settings": { "_inline_size": 40 },
+              "elements": [
+                { "id": "contact_info_list", "elType": "widget", "widgetType": "icon-list" }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section_contact_faq",
+      "elType": "section",
+      "elements": [
+        {
+          "id": "column_contact_faq",
+          "elType": "column",
+          "elements": [
+            { "id": "faq_accordion", "elType": "widget", "widgetType": "accordion" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section_contact_map",
+      "elType": "section",
+      "elements": [
+        {
+          "id": "column_contact_map",
+          "elType": "column",
+          "elements": [
+            { "id": "map_widget", "elType": "widget", "widgetType": "google_maps", "settings": { "address": "Lomé, Togo" } }
+          ]
+        }
+      ]
+    }
+  ]
+}

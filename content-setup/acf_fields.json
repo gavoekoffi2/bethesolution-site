@@ -1,0 +1,44 @@
+[
+    {
+        "key": "group_resource_details",
+        "title": "Resource Details",
+        "fields": [
+            { "key": "field_resource_author", "label": "Author", "name": "author", "type": "text" },
+            { "key": "field_resource_year", "label": "Year", "name": "year", "type": "number" },
+            { "key": "field_resource_downloads", "label": "Downloads", "name": "downloads", "type": "number" },
+            { "key": "field_resource_rating", "label": "Rating", "name": "rating", "type": "number", "step": "0.1" },
+            { "key": "field_resource_file", "label": "PDF File", "name": "file_url", "type": "file" },
+            { "key": "field_resource_online_link", "label": "Read Online Link", "name": "online_link", "type": "url" }
+        ],
+        "location": [ [ { "param": "post_type", "operator": "==", "value": "resource" } ] ]
+    },
+    {
+        "key": "group_mentor_details",
+        "title": "Mentor Details",
+        "fields": [
+            { "key": "field_mentor_title", "label": "Job Title", "name": "job_title", "type": "text" },
+            { "key": "field_mentor_company", "label": "Company", "name": "company", "type": "text" },
+            { "key": "field_mentor_status", "label": "Status", "name": "status", "type": "select", "choices": { "available": "Available", "unavailable": "Unavailable" } },
+            { "key": "field_mentor_rating", "label": "Rating", "name": "rating", "type": "number", "step": "0.1" },
+            { "key": "field_mentor_expertise", "label": "Expertise", "name": "expertise", "type": "taxonomy", "taxonomy": "category", "field_type": "checkbox" },
+            { "key": "field_mentor_experience", "label": "Experience (years)", "name": "experience", "type": "number" },
+            { "key": "field_mentor_location", "label": "Location", "name": "location", "type": "text" },
+            { "key": "field_mentor_mentees", "label": "Mentees", "name": "mentees_count", "type": "number" }
+        ],
+        "location": [ [ { "param": "post_type", "operator": "==", "value": "mentor" } ] ]
+    },
+    {
+        "key": "group_course_details",
+        "title": "Course Details",
+        "fields": [
+            { "key": "field_course_price", "label": "Price", "name": "price", "type": "text" },
+            { "key": "field_course_duration", "label": "Duration", "name": "duration", "type": "text" },
+            { "key": "field_course_enrolled", "label": "Enrolled Students", "name": "enrolled_students", "type": "number" },
+            { "key": "field_course_rating", "label": "Rating", "name": "rating", "type": "number", "step": "0.1" },
+            { "key": "field_course_what_you_get", "label": "What You'll Get", "name": "what_you_get", "type": "repeater", "sub_fields": [ { "key": "field_course_benefit", "label": "Benefit", "name": "benefit", "type": "text" } ] },
+            { "key": "field_course_key_figures", "label": "Key Figures", "name": "key_figures", "type": "repeater", "sub_fields": [ { "key": "field_course_figure_value", "label": "Value", "name": "value", "type": "text" }, { "key": "field_course_figure_label", "label": "Label", "name": "label", "type": "text" } ] },
+            { "key": "field_course_program", "label": "Detailed Program", "name": "detailed_program", "type": "repeater", "sub_fields": [ { "key": "field_course_module_title", "label": "Module Title", "name": "module_title", "type": "text" }, { "key": "field_course_module_duration", "label": "Duration", "name": "module_duration", "type": "text" } ] }
+        ],
+        "location": [ [ { "param": "post_type", "operator": "==", "value": "course" } ] ]
+    }
+]
