@@ -1,0 +1,49 @@
+{
+  "version": "0.4",
+  "title": "Single Post",
+  "type": "single-post",
+  "content": [
+    {
+      "id": "section_single_post_content",
+      "elType": "section",
+      "elements": [
+        {
+          "id": "column_single_post_content",
+          "elType": "column",
+          "elements": [
+            {
+              "id": "post_title",
+              "elType": "widget",
+              "widgetType": "post-title"
+            },
+            {
+              "id": "post_info",
+              "elType": "widget",
+              "widgetType": "post-info"
+            },
+            {
+              "id": "post_featured_image",
+              "elType": "widget",
+              "widgetType": "featured-image"
+            },
+            {
+              "id": "post_content",
+              "elType": "widget",
+              "widgetType": "post-content"
+            },
+            {
+              "id": "post_share_buttons",
+              "elType": "widget",
+              "widgetType": "share-buttons"
+            },
+            {
+              "id": "post_comments",
+              "elType": "widget",
+              "widgetType": "post-comments"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

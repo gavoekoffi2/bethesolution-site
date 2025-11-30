@@ -1,0 +1,67 @@
+{
+  "version": "0.4",
+  "title": "Actualités Archive",
+  "type": "archive",
+  "content": [
+    {
+      "id": "section_actualites_hero",
+      "elType": "section",
+      "elements": [
+        {
+          "id": "column_actualites_hero",
+          "elType": "column",
+          "elements": [
+            { "id": "actualites_heading", "elType": "widget", "widgetType": "heading", "settings": { "title": "Actualités et Blog" } }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section_actualites_featured",
+      "elType": "section",
+      "elements": [
+        {
+          "id": "column_actualites_featured",
+          "elType": "column",
+          "elements": [
+            { "id": "heading_featured", "elType": "widget", "widgetType": "heading", "settings": { "title": "Articles en vedette" } },
+            {
+              "id": "posts_featured",
+              "elType": "widget",
+              "widgetType": "posts",
+              "settings": {
+                "post_type": "post",
+                "posts_per_page": 3,
+                "query_by": "category",
+                "query_category": "featured"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section_actualites_all",
+      "elType": "section",
+      "elements": [
+        {
+          "id": "column_actualites_all",
+          "elType": "column",
+          "elements": [
+            { "id": "heading_all", "elType": "widget", "widgetType": "heading", "settings": { "title": "Tous les articles" } },
+            {
+              "id": "posts_all",
+              "elType": "widget",
+              "widgetType": "posts",
+              "settings": {
+                "post_type": "post",
+                "posts_per_page": 9,
+                "show_pagination": "yes"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

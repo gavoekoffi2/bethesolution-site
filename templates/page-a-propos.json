@@ -1,0 +1,79 @@
+{
+  "version": "0.4",
+  "title": "À Propos",
+  "type": "page",
+  "content": [
+    {
+      "id": "section_propos_hero",
+      "elType": "section",
+      "settings": {
+        "background_color": "#f9fafb"
+      },
+      "elements": [
+        {
+          "id": "column_propos_hero",
+          "elType": "column",
+          "elements": [
+            { "id": "propos_heading", "elType": "widget", "widgetType": "heading", "settings": { "title": "Be The Solution Academy" } }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section_propos_stats",
+      "elType": "section",
+      "elements": [
+        {
+          "id": "column_propos_stats",
+          "elType": "column",
+          "elements": [
+            { "id": "inner_section_propos_stats", "elType": "section", "elements": [ /* 4 columns for stats */ ] }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section_propos_mission",
+      "elType": "section",
+      "elements": [
+        {
+          "id": "column_propos_mission",
+          "elType": "column",
+          "elements": [
+            { "id": "inner_section_mission", "elType": "section", "elements": [
+                {
+                    "id": "mission_text_col",
+                    "elType": "column",
+                    "elements": [
+                        { "id": "mission_heading", "elType": "widget", "widgetType": "heading", "settings": { "title": "Notre Mission" } },
+                        { "id": "mission_text", "elType": "widget", "widgetType": "text-editor" }
+                    ]
+                },
+                {
+                    "id": "vision_text_col",
+                    "elType": "column",
+                    "elements": [
+                        { "id": "vision_heading", "elType": "widget", "widgetType": "heading", "settings": { "title": "Notre Vision" } },
+                        { "id": "vision_text", "elType": "widget", "widgetType": "text-editor" }
+                    ]
+                }
+            ] }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section_propos_values",
+      "elType": "section",
+      "elements": [
+        {
+          "id": "column_propos_values",
+          "elType": "column",
+          "elements": [
+             { "id": "inner_section_values", "elType": "section", "elements": [ /* 3 columns for values */ ] }
+          ]
+        }
+      ]
+    }
+  ]
+}

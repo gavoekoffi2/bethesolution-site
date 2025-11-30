@@ -1,0 +1,73 @@
+{
+  "version": "0.4",
+  "title": "MOOC Archive",
+  "type": "archive",
+  "content": [
+    {
+      "id": "section_mooc_hero",
+      "elType": "section",
+      "settings": {
+        "background_image": { "url": "images/mooc-hero-training-v2.jpg" }
+      },
+      "elements": [
+        {
+          "id": "column_mooc_hero",
+          "elType": "column",
+          "elements": [
+            { "id": "mooc_heading", "elType": "widget", "widgetType": "heading", "settings": { "title": "Plateforme de Formation d'Excellence" } }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section_mooc_courses",
+      "elType": "section",
+      "elements": [
+        {
+          "id": "column_mooc_courses",
+          "elType": "column",
+          "elements": [
+            {
+              "id": "tabs_courses",
+              "elType": "widget",
+              "widgetType": "tabs",
+              "tabs": [
+                {
+                  "tab_title": "Curriculum DURAR",
+                  "tab_content": [
+                    { "id": "posts_durar", "elType": "widget", "widgetType": "posts", "settings": { "post_type": "course", "tax_query": { "taxonomy": "course_category", "terms": ["durar"] } } }
+                  ]
+                },
+                {
+                  "tab_title": "Devenir Solupreneur",
+                  "tab_content": [
+                     { "id": "posts_solupreneur", "elType": "widget", "widgetType": "posts", "settings": { "post_type": "course", "tax_query": { "taxonomy": "course_category", "terms": ["solupreneur"] } } }
+                  ]
+                },
+                {
+                  "tab_title": "Métiers du Numérique",
+                  "tab_content": [
+                     { "id": "posts_numeric", "elType": "widget", "widgetType": "posts", "settings": { "post_type": "course", "tax_query": { "taxonomy": "course_category", "terms": ["numerique"] } } }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section_mooc_testimonials",
+      "elType": "section",
+      "elements": [
+        {
+          "id": "column_mooc_testimonials",
+          "elType": "column",
+          "elements": [
+             { "id": "testimonials_slider", "elType": "widget", "widgetType": "testimonial-carousel" }
+          ]
+        }
+      ]
+    }
+  ]
+}

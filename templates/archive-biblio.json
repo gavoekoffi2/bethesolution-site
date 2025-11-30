@@ -1,0 +1,62 @@
+{
+  "version": "0.4",
+  "title": "Biblio Archive",
+  "type": "archive",
+  "content": [
+    {
+      "id": "section_biblio_hero",
+      "elType": "section",
+      "settings": {
+        "background_image": { "url": "images/biblio-hero-library.jpg" }
+      },
+      "elements": [
+        {
+          "id": "column_biblio_hero",
+          "elType": "column",
+          "elements": [
+            { "id": "biblio_heading", "elType": "widget", "widgetType": "heading", "settings": { "title": "Bibliothèque Numérique d'Excellence" } }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section_biblio_filters",
+      "elType": "section",
+      "elements": [
+        {
+          "id": "column_biblio_filters",
+          "elType": "column",
+          "elements": [
+            { "id": "filter_buttons", "elType": "widget", "widgetType": "posts", "settings": { "show_filter_bar": "yes" } }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section_biblio_grid",
+      "elType": "section",
+      "elements": [
+        {
+          "id": "column_biblio_grid",
+          "elType": "column",
+          "elements": [
+            {
+              "id": "posts_grid_biblio",
+              "elType": "widget",
+              "widgetType": "posts",
+              "settings": {
+                "post_type": "resource",
+                "posts_per_page": 9,
+                "skin": "cards",
+                "show_image": "yes",
+                "show_title": "yes",
+                "show_excerpt": "yes",
+                "show_read_more": "yes"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
